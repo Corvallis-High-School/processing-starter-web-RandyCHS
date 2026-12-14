@@ -6,13 +6,12 @@
             "name": "MySketch",
             "request": "launch",
             "mainClass": "edu.corvallis.processing.MySketch",
-            "projectName": "processing-starter"
         },
         {
             "type": "java",
             "name": "Run Processing Sketch",
             "request": "launch",
-            "mainClass": "edu.corvallis.processing.Sketch"
+            "mainClass": "edu.corvallis.processing.ProcessingSketch"
         }
     ]
 }
